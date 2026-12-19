@@ -1,0 +1,53 @@
+{
+ "app": "Tyria Companion",
+ "channel": "friends",
+ "version": "v120",
+ "number": 120,
+ "file": "tyria-companion-friends-v120.html",
+ "sha256": "42544758df64da2c3720808283fd3c2ff77b1a26f97cbca886a6a9209474a0a4",
+ "size": 5231607,
+ "published": "2026-12-19T07:08:34Z",
+ "notes": [
+  {
+   "version": "v120",
+   "text": "HUD camera markers and compass ribbon."
+  },
+  {
+   "version": "v119",
+   "text": "HUD camera markers."
+  },
+  {
+   "version": "v118",
+   "text": "Story search box keeps its focus and cursor when the app redraws the tab on its own (a picture arrived, a Refresh)."
+  },
+  {
+   "version": "v116",
+   "text": "Camera markers inside heart areas."
+  },
+  {
+   "version": "v112",
+   "text": "The Story tab."
+  },
+  {
+   "version": "v111",
+   "text": "Built-in heights for waypoints, vistas and hero challenges."
+  },
+  {
+   "version": "v110",
+   "text": "Every map with map completion in the Map completion sub-tab, each in its own section."
+  },
+  {
+   "version": "v109",
+   "text": "Show on map on the Timers tab's event card."
+  },
+  {
+   "version": "v108",
+   "text": "Refresh warnings and errors no longer squeeze the top bar."
+  },
+  {
+   "version": "v107",
+   "text": "Live map glide stays steady on a busy PC."
+  }
+ ],
+ "sig": "ub/6QFQh4Xg4tXYsion07//UBIweVmgOnkXnC7Jdp9mubDeMI6sWVaKW6fxmQDl7wQZxNd5t7l3ojSFvFXrM6Q=="
+}
