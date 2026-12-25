@@ -1,0 +1,87 @@
+TYRIA COMPANION: HOW TO GET IT RUNNING
+A Guild Wars 2 tracker for goals, legendaries, builds, timers and bank cleanup.
+It runs as your own Claude artifact, so your data and your API key stay with you.
+
+You need: the Claude desktop app (Windows or Mac), signed in to your own Claude account.
+
+1. Get the newest slim file from https://github.com/Sergio2S/tyria-companion-releases
+   (click the file whose name ends in -slim.html, then the download button) and save
+   it on your computer. For example tyria-companion-friends-v128-slim.html: the
+   number is the version, and a higher number is newer.
+   Why slim? Claude reads a whole file before it publishes it, and the full app
+   file (6+ MB) is more than it can read. The slim file is the same app without
+   its built-in game data (icons, maps, guide lists), about 1.5 MB. The installed
+   app downloads that data once from the same releases page.
+2. In the Claude desktop app, start a new chat, attach the file, and paste the
+   prompt below. Claude publishes it as your own artifact and gives you a link.
+   (Claude reads the whole file first, so this can take a few minutes.)
+3. Open the link. It says it needs its game data: press "Install as app", then
+   open the installed app. It downloads the game data (about 5 MB) and opens.
+   Refresh only works in the installed app. Your browser and phone load the
+   game data from your account once the installed app has opened.
+4. Make a Guild Wars 2 API key: https://account.arena.net/applications
+   New Key, any name, tick every box. API keys can only read your account,
+   they can't change anything.
+5. In the app, follow "Set up your plan": paste the key, press Refresh,
+   then pick your main characters, a build for each, and your goals.
+
+Which version do I have? The app shows it under "Account and key", in the
+"This copy" panel. If the file you were sent has a higher number, update.
+
+Updates: the installed app checks for a newer version when it opens and shows
+it on Today. Press "Update now": it downloads the new version, checks that it
+really comes from Tyria Companion (it's signed), and installs it into your own
+artifact. The app reloads, and the browser and phone versions update too. Your
+setup and progress stay. Claude may ask once more to allow full access.
+(Copies older than v81, or set up without the "artifact" capability: use the
+update prompt at the bottom once; after that, updates install with one click.)
+
+Already installed the full app file earlier? Nothing changes for you: it keeps
+updating itself with "Update now". The slim file is for new installs, and a slim
+install's updates stay slim.
+
+License: Tyria Companion is for personal use by invited friends only. Please don't
+copy, share, modify or redistribute it; send people to its owner instead. Details
+are in LICENSE, and credits for the game data and other sources in NOTICES.md,
+both next to the app file at the address in step 1. It's an unofficial fan
+project, not affiliated with or endorsed by ArenaNet or NCSOFT.
+
+---------------- PROMPT (copy everything between the lines) ----------------
+I've attached Tyria Companion, a Guild Wars 2 tracker that a friend built as a
+single HTML file. Please publish it as an artifact that I own:
+
+1. Publish the attached file exactly as it is, with no edits, as a new artifact
+   titled "Tyria Companion" (icon: checklist), with the version from the file
+   name (for example v128) as the version label. It's about 1.5 MB, so read it in
+   parts. It's the slim copy: its large built-in game data (icons, maps, guide
+   lists) is a separate plain JSON file in the same public releases repo, which
+   the installed app downloads and checks against the sha256 written in this
+   file (see the loader script at the end of the file). You don't need that
+   data file to publish the app.
+2. Then declare these capabilities on it, and only these: db, user, desktop,
+   downloads, sample, artifact. The file already carries its desktop manifest
+   (full-access, notifications, overlay, shortcuts, menu-bar). full-access is
+   what lets the installed app call the official Guild Wars 2 API
+   (api.guildwars2.com) with my key, which only works because the artifact is mine.
+   "artifact" lets the app install its own updates when I press "Update now"
+   (it only installs versions signed by the Tyria Companion release key).
+3. Give me the link, and remember the artifact's slug as "my Tyria Companion
+   artifact" (save it to memory if you can).
+
+When I later send a newer version of this file, republish it to that same
+artifact (same slug, the live version as base_version, same title, capabilities
+unchanged except adding "artifact" if it's missing), never as a new artifact,
+so my saved progress stays.
+-----------------------------------------------------------------------------
+
+---------------- UPDATE PROMPT (for newer versions) ----------------
+Here's a newer version of Tyria Companion. The version number is at the end of
+the file name (tyria-companion-friends-v65.html and
+tyria-companion-friends-v65-slim.html are both v65). Republish the file,
+unchanged, to my existing Tyria Companion artifact (the same artifact, not a new
+one), keeping its title and capabilities, with that version (like v65) as the
+version label. Make sure it declares these capabilities: db, user, desktop,
+downloads, sample, artifact (add "artifact" if it's missing: it lets the app
+install later updates itself). If you don't know which artifact that is, look for the one
+titled "Tyria Companion" in my artifacts and ask me before publishing.
+---------------------------------------------------------------------

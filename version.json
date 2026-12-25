@@ -1,0 +1,64 @@
+{
+ "app": "Tyria Companion",
+ "channel": "friends",
+ "version": "v133",
+ "number": 133,
+ "file": "tyria-companion-friends-v133.html",
+ "sha256": "a932fd31087e21c483ef36952529908d1739f3571f188a269fe0c9f63aedbe43",
+ "size": 6683916,
+ "published": "2026-12-25T08:01:41Z",
+ "notes": [
+  {
+   "version": "v133",
+   "text": "Stability."
+  },
+  {
+   "version": "v132",
+   "text": "Every map point has its real name, and the name in the card of a clicked point is the link to its wiki page."
+  },
+  {
+   "version": "v131",
+   "text": "Map completion routes follow you, in the Map tab, the HUD and the panel alike."
+  },
+  {
+   "version": "v130",
+   "text": "Castora maps have their map picture on the HUD minimap, the panel minimap and the Map tab."
+  },
+  {
+   "version": "v129",
+   "text": "HUD Timers card."
+  },
+  {
+   "version": "v128",
+   "text": "One legendary order everywhere."
+  },
+  {
+   "version": "v127",
+   "text": "Items."
+  },
+  {
+   "version": "v126",
+   "text": "PvP guides in Find guides."
+  },
+  {
+   "version": "v125",
+   "text": "My builds."
+  },
+  {
+   "version": "v124",
+   "text": "Done for the nearest place."
+  }
+ ],
+ "sig": "V7C7LW/Y9cLNhVFN32SRa/kOXo0RMeCNcQNa/gd12w0fTlNSHNSYz4Z5M6by/hUc4CxwiEfXTdoogMgjZ7a3AA==",
+ "slim": {
+  "file": "tyria-companion-friends-v133-slim.html",
+  "sha256": "0310d6021c7a6f53b3746319de3c0f439a0312d531b2a4a9e2c954b3314df0ac",
+  "size": 1605229,
+  "sig": "gBUBpHjof0Nw1Es17oUMcKeaqeUX6YUiy5fC1RvXa0R7Jq+0lfjCkluw3byEZYx9YplZy8Dr3ETJ/kl2ra2Tzw==",
+  "data": "tyria-companion-data-b0d42758ef9d.json",
+  "older": [
+   "tyria-companion-data-8181b7c67eaf.json",
+   "tyria-companion-data-f63d6840516a.json"
+  ]
+ }
+}
