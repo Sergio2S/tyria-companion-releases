@@ -1,0 +1,30 @@
+Tyria Companion
+Copyright © 2026 Sergio2S (https://github.com/Sergio2S). All rights reserved.
+
+This license covers Tyria Companion: the app (every tyria-companion*.html file), its source code, build
+scripts, tests and documentation, and everything else in this repository that was written for the project.
+It does not cover the third-party material listed in NOTICES.md, which stays under its owners' own terms.
+
+1. Personal use by invited friends only. If the owner invited you to use Tyria Companion, you may install
+   it as your own Claude artifact, keep it updated with the versions the owner publishes at
+   https://github.com/Sergio2S/tyria-companion-releases, and use it for your own non-commercial play of
+   Guild Wars 2. Nobody else is given any right to use it.
+
+2. Without the owner's written permission you may not:
+   - copy, share or redistribute the app or any part of it, beyond installing it for yourself as above
+     (point other people to the owner instead);
+   - modify it, or publish a modified version of it;
+   - reuse its code, data, design or text in any other project;
+   - sell it, charge for access to it, or use it for any commercial purpose.
+
+3. Where this repository is public, GitHub's Terms of Service let others view it and fork it on GitHub.
+   That gives no other right, including none of those listed in point 2.
+
+4. The app is provided "as is", without warranty of any kind. The owner is not liable for any claim,
+   damage or loss arising from its use, including anything that happens to your Guild Wars 2 account.
+
+5. These permissions end automatically if you break these terms. Then stop using the app and delete
+   your copy.
+
+Tyria Companion is an unofficial fan project. It is not affiliated with or endorsed by ArenaNet or
+NCSOFT. Credits and third-party notices are in NOTICES.md.

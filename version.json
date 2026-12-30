@@ -1,0 +1,69 @@
+{
+ "app": "Tyria Companion",
+ "channel": "friends",
+ "version": "v151",
+ "number": 151,
+ "file": "tyria-companion-friends-v151.html",
+ "sha256": "2da8beff8422a1f45021436b5bd99a17b267519b86328e098a8e056db3da4860",
+ "size": 10630754,
+ "published": "2026-12-30T02:49:36Z",
+ "notes": [
+  {
+   "version": "v151",
+   "text": "ArcDPS card against ArcDPS's own window."
+  },
+  {
+   "version": "v150",
+   "text": "HUD timers."
+  },
+  {
+   "version": "v149",
+   "text": "Masteries, a fourth Map sub-tab, and the mastery icons the map lacked."
+  },
+  {
+   "version": "v148",
+   "text": "Legendary walkthroughs for a first timer."
+  },
+  {
+   "version": "v147",
+   "text": "The pinned, still empty ArcDPS card no longer jumps to its larger size when you click elsewhere on the HUD."
+  },
+  {
+   "version": "v146",
+   "text": "Farming path, steadier when the camera swings."
+  },
+  {
+   "version": "v145",
+   "text": "Map tab."
+  },
+  {
+   "version": "v144",
+   "text": "A faster Refresh, and a quick refresh by itself."
+  },
+  {
+   "version": "v143",
+   "text": "A Goals tab."
+  },
+  {
+   "version": "v141",
+   "text": "All farming routes from both packs."
+  }
+ ],
+ "sig": "HwUTOzG8H04sk1M80Q8QXWIMJ495VCEXqn5ij9qirb7hrpXuy6JQoABgGr5PZ7L6hId65vLZ3NLyJvInkBLIjw==",
+ "slim": {
+  "file": "tyria-companion-friends-v151-slim.html",
+  "sha256": "039c1ca791ea51cce07ae35710c4f436dcc6aa710e28fb9d7026374721ea0b0a",
+  "size": 2081186,
+  "sig": "SH+GLptiy4L/ZwjtIK/LER1aZssAaDKqPwqZeBdCuu4Dfy6FtWCIzDrakiDsXvXfO3LF0oaqAoWLr00F07GC+g==",
+  "data": "tyria-companion-data-99180a5d53f7.json",
+  "older": [
+   "tyria-companion-data-941028306084.json",
+   "tyria-companion-data-6ed3facba0ca.json",
+   "tyria-companion-data-352b49a7881a.json",
+   "tyria-companion-data-b4950f3b62f5.json",
+   "tyria-companion-data-bc2a94a91936.json",
+   "tyria-companion-data-985722b6b440.json",
+   "tyria-companion-data-b0d42758ef9d.json"
+  ]
+ }
+}
